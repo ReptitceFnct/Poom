@@ -1,0 +1,31 @@
+# Unity folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+
+# Visual Studio files
+*.csproj
+*.sln
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+.vs/
+*.ipch
+*.pub
+
+# OS junk
+.DS_Store
+Thumbs.dbkey
+key.pub
+.~lock.key.pub#
+key
